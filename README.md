@@ -1,13 +1,17 @@
 <!--
-  GitHub Profile README
-  Instrucciones rápidas:
-  1. Crea un repo PÚBLICO con el mismo nombre que tu usuario de GitHub (ej. siglinde/siglinde)
-  2. Sube este archivo como README.md en la raíz del repo
-  3. Reemplaza TU_USUARIO_GITHUB por tu usuario real (Ctrl+H)
-  4. Ajusta links de contacto y los repos destacados al final
+  GitHub Profile README — v2
+  ★ Reemplaza URL_DEL_GIF por el link del gif de chispas que elijas.
+    Cómo obtenerlo: entra a giphy.com, busca "sparkles" o "chispas",
+    haz click en el gif, botón derecho → "Copiar dirección de la imagen".
+    El link debe terminar en .gif
 -->
 
-<h1 align="center">Hola, soy Siglinde 👋</h1>
+<h1 align="center">Hola, soy 4r4trix ✨</h1>
+
+<p align="center">
+  <img src="URL_DEL_GIF_DE_CHISPAS" width="220" alt="" />
+</p>
+
 <p align="center">
   <em>Senior Odoo Consultant · ORM scripting · Functional architecture</em>
 </p>
@@ -24,10 +28,8 @@
 
 ### 🧭 Sobre mí
 
-Llevo **+10 años** implementando Odoo en sectores tan distintos como distribución de motocicletas, cerámica, cartón industrial, cumplimiento normativo Anexo 30 y e-commerce. Mi enfoque combina **arquitectura funcional sólida** con **scripts ORM defensivos** que sobreviven a entornos productivos reales.
+Mi mayor experiencia ha sido en el **sector de hidrocarburos** — venta, transportación y logística — y posteriormente en **diversos sectores privados**.
 
-- 🏍️ Actualmente liderando la implementación de **Odoo 19 Enterprise** para un distribuidor Piaggio/Shineray
-- 🧱 Multi-almacén, CRM, ventas, inventario, contabilidad y desarrollo a la medida
 - 🧪 Diagnóstico, migración y rescate de configuraciones rotas como deporte favorito
 - 📚 Comparto hallazgos de la API de Odoo 19 conforme los descubro en producción
 
@@ -41,17 +43,8 @@ Backend    Python · PostgreSQL · XML-RPC · Odoo ORM
 DevOps     Odoo.sh · Git · Docker · Linux
 Tooling    Jupyter · Odoo Shell · psql · VS Code
 Frontend   QWeb · OWL · XML views
-Otros      Bash · Markdown · ReST
+Otros      Bash · Markdown · ReST · JSON
 ```
-
----
-
-### 🚀 En qué estoy trabajando
-
-- ⚙️ Scripts ORM idempotentes con **detección defensiva de campos** vía `_fields` introspection
-- 🏬 Configuración de **108 almacenes** con rutas de reabasto inter-almacén y cross-docking
-- 💸 Carga masiva de pricelists, categorías contables y posiciones fiscales
-- 📦 Flujos de consignación, distribuidor y garantía con CFDI Tipo Traslado/Ingreso
 
 ---
 
@@ -71,20 +64,13 @@ Otros      Bash · Markdown · ReST
 ### 📊 Stats
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=TU_USUARIO_GITHUB&show_icons=true&theme=midnight-purple&hide_border=true&count_private=true" height="165" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=TU_USUARIO_GITHUB&layout=compact&theme=midnight-purple&hide_border=true" height="165" />
+  <img src="https://github-readme-stats.vercel.app/api?username=4r4trix&show_icons=true&theme=midnight-purple&hide_border=true&count_private=true" height="165" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=4r4trix&layout=compact&theme=midnight-purple&hide_border=true" height="165" />
 </p>
-
----
-
-### 📫 Contacto
-
-- 💼 LinkedIn: [linkedin.com/in/TU_PERFIL](https://linkedin.com/in/TU_PERFIL)
-- ✉️ Email: tu.correo@dominio.com
-- 🌐 Portfolio: [tudominio.com](https://tudominio.com)
 
 ---
 
 <p align="center">
-  <em>“In Odoo, defensive scripting is not paranoia — it's professionalism.”</em>
+  <em>"In Odoo, defensive scripting is not paranoia — it's professionalism."</em>
 </p>
+
